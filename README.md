@@ -15,7 +15,6 @@ Open multiple tabs with the same URL to test synchronization.
 
 - Shared counter synchronized across tabs
 - Real-time chat with message expiration
-- Typing indicators
 - Message deletion
 
 ## Tech Stack
